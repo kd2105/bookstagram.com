@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en" oncontextmenu="return false">
+
+<head>
+
+    <!-- Meta security -->
+    <!-- <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:;"> -->
+
+    <!-- Meta charset -->
+    <meta charset="UTF-8">
+
+    <!-- Meta Viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Meta Title -->
+    <title>Bookstagram | Dive with us into the ocean of books </title>
+
+    <!-- Meta description -->
+    <meta name="description" content="Bookstagram | Dive with us into the ocean of books">
+
+    <!-- Meta Keywords -->
+    <meta name="keywords" content="Bookstagram | Dive with us into the ocean of books">
+
+    <!-- Meta author -->
+    <meta name="author" content="Bookstagram | Dive with us into the ocean of books">
+
+    <!-- favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/logo.png">
+
+    <!-- bootstrap-css -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!-- Font awesome -->
+    <link rel="stylesheet" href="assets/fontawesome-6.4/css/all.min.css">
+
+    <!-- Line awesome -->
+    <link rel="stylesheet" href="assets/Lineawesome-1.3.0/css/line-awesome.min.css">
+
+    <!-- Owl cauousel css -->
+    <link rel="stylesheet" href="assets/css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+
+    <!-- AOS animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom css -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/read.css">
+
+</head>
+
+<body>
+    <!-- loader -->
+    <div class="loader-wrapper">
+        <img src="assets/images/loader.gif" alt="load" class="img-fluid" id="loader">
+    </div>
+
+    <!-- login-nav -->
+    <header class="sticky-top">
+        <nav class="navbar">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><img src="assets/images/logo.png" alt="logo" class="img-fluid"
+                        id="logo" >Bookstragram</a>
+                <div class="login">
+                    <a href="bkst01.html"><i class="fa-solid fa-cart-shopping me-4"></i></a>
+                    <div class="dropdown">
+                        <button class="btn  dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            <i class="fa fa-user"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Sign in</a></li>
+                            <li><a class="dropdown-item" href="#">Register</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- end -->
+
+    <!-- main menu -->
+    <section class="menu" id="menu">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Categories
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Biography</a></li>
+                                <li><a class="dropdown-item" href="#">Children's Literature</a></li>
+                                <li><a class="dropdown-item" href="#">Fantasy</a></li>
+                                <li><a class="dropdown-item" href="#">Literature Fiction</a></li>
+                                <li><a class="dropdown-item" href="#">Thriller</a></li>
+                                <li><a class="dropdown-item" href="#">Adventure Fiction</a></li>
+                                <li><a class="dropdown-item" href="#">Classics</a></li>
+                                <li><a class="dropdown-item" href="#">Self-help Book</a></li>
+                                <li><a class="dropdown-item" href="#">Horror</a></li>
+                                <li><a class="dropdown-item" href="#">Historical Fiction</a></li>
+                                <li><a class="dropdown-item" href="#">History</a></li>
+                                <li><a class="dropdown-item" href="#">Cookbook</a></li>
+                                <li><a class="dropdown-item" href="#">Poetry</a></li>
+                                <li><a class="dropdown-item" href="#">Mystery</a></li>
+                                <li><a class="dropdown-item" href="#">Romantic Novel</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="reviews.html">Reviews</a>
+                        </li>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="promote.html">Promote</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </section>
+    <!-- end -->
+
+    <!-- product view -->
+    <section class="product py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-12 col-sm-12 mt-3">
+                    <div class="proimage">
+                        <img src="assets/images/rev-1.jpg" alt="rev-1" id="img-view" class="img-fluid mb-3">
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-md-12 col-sm-12 mt-3">
+                    <div class="prodisplay">
+                        <h2>The Hunger Games</h2>
+                        <p>By Suzanne Collins</p>
+                        <span class="rate">Ratings:</span>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span class="star">4.4/5</span>
+                        <span class="rare">2340 ratings and 15,000 reviews</span>
+                        <h4>Key Highlights:</h4>
+                        <ul>
+                            <li>Compelling protagonist</li>
+                            <li>Dystopian world-building </li>
+                            <li>Themes of survival and rebellion</li>
+                            <li> Engaging plot</li>
+                            <li>Emotional depth</li>
+                            <li> Social commentary</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-12 col-sm-12 mt-3">
+                    <div class="proview">
+                        <p class="price">$10.84</p>
+                        <p><a href="#"><button class="btn-add" id="add-btn">Add To Cart</button></a></p>
+                        <p><a href="#"><button class="btn-buy" id="buy-btn">Buy Now</button></a></p>
+                        <a href="#details"><button class="btn-more" id="more-btn">View More <i
+                                    class="fa-solid fa-arrow-down ms-2"></i></button></a>
+                    </div>
+
+                    <div class="proof py-4">
+                        <p class="d-inline-flex gap-1">
+                            <button class="btn-avail" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
+                                <i class="fa-solid fa-tag me-2"></i>Click to avail offers <i
+                                    class="fa-solid fa-arrow-down-long ms-2"></i>
+                            </button>
+                        </p>
+                        <div class="collapse" id="collapseExample">
+                            <div class="card card-body">
+                                <p>Get 10% off on purchasing a book. Offer Code: <b><em><code>5BK01NM</code></b></em>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <!-- end -->
+
+    <!-- Similar Books -->
+    <section class="arrivals py-5">
+        <h1 class="text-center mb-4">Similar Books</h1>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="owl-carousel owl-theme">
+
+                        <!-- item-1 -->
+                        <div class="item">
+                            <div class="trend">
+                                <div class="trend-img">
+                                    <img src="assets/images/nw-1.jpg" alt="trend-rev-103211111221456464"
+                                        class="img-fluid" id="img-trend">
+                                    <button class="btn-price">$9.99</button>
+                                    <button class="btn-trend">New</button>
+                                </div>
+                                <div class="trend-content">
+                                    <h3>Daydream</h3>
+                                    <p>Hannah Grace</p>
+                                    <p>
+                                        <a href=""><button class="btn-add">Add To Cart</button></a>
+                                    </p>
+                                    <a href="#"><button class="btn-read">Read More</button></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- item-2 -->
+                        <div class="item">
+                            <div class="trend">
+                                <div class="trend-img">
+                                    <img src="assets/images/nw-2.jpg" alt="trend-rev-103211111221456464"
+                                        class="img-fluid" id="img-trend">
+                                    <button class="btn-price">$13.99</button>
+                                    <button class="btn-trend">New</button>
+                                </div>
+                                <div class="trend-content">
+                                    <h3>Funny Story</h3>
+                                    <p>Emily Henry</p>
+                                    <p>
+                                        <a href=""><button class="btn-add">Add To Cart</button></a>
+                                    </p>
+                                    <a href="#"><button class="btn-read">Read More</button></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- item-3 -->
+                        <div class="item">
+                            <div class="trend">
+                                <div class="trend-img">
+                                    <img src="assets/images/nw-3.jpg" alt="trend-rev-103211111221456464"
+                                        class="img-fluid" id="img-trend">
+                                    <button class="btn-price">$15.99</button>
+                                    <button class="btn-trend">New</button>
+                                </div>
+                                <div class="trend-content">
+                                    <h3>The Grandest Game</h3>
+                                    <p>Jennifer Lynn Barnes</p>
+                                    <p>
+                                        <a href=""><button class="btn-add">Add To Cart</button></a>
+                                    </p>
+                                    <a href="#"><button class="btn-read">Read More</button></a>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- item-4 -->
+                        <div class="item">
+                            <div class="trend">
+                                <div class="trend-img">
+                                    <img src="assets/images/rev-4.jpg" alt="trend-rev-103211111221456464"
+                                        class="img-fluid" id="img-trend">
+                                    <button class="btn-price">$5.99</button>
+                                    <button class="btn-trend">74%</button>
+                                </div>
+                                <div class="trend-content">
+                                    <h3>Mockingjay</h3>
+                                    <p>Suzanne Collins</p>
+                                    <p>
+                                        <a href=""><button class="btn-add">Add To Cart</button></a>
+                                    </p>
+                                    <a href="#"><button class="btn-read">Read More</button></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- item-5 -->
+                        <div class="item">
+                            <div class="trend">
+                                <div class="trend-img">
+                                    <img src="assets/images/nw-5.jpg" alt="trend-rev-103211111221456464"
+                                        class="img-fluid" id="img-trend">
+                                    <button class="btn-price">$11.99</button>
+                                    <button class="btn-trend">New</button>
+                                </div>
+                                <div class="trend-content">
+                                    <h3>Onyx Storm</h3>
+                                    <p>Rebecca Yarros</p>
+                                    <p>
+                                        <a href=""><button class="btn-add">Add To Cart</button></a>
+                                    </p>
+                                    <a href="#"><button class="btn-read">Read More</button></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- item-6 -->
+                        <div class="item">
+                            <div class="trend">
+                                <div class="trend-img">
+                                    <img src="assets/images/rev-2.jpg" alt="trend-rev-103211111221456464"
+                                        class="img-fluid" id="img-trend">
+                                    <button class="btn-price">$5.99</button>
+                                    <button class="btn-trend">36%</button>
+                                </div>
+                                <div class="trend-content">
+                                    <h3>Catching Fire</h3>
+                                    <p>Suzanne Collins</p>
+                                    <p>
+                                        <a href=""><button class="btn-add">Add To Cart</button></a>
+                                    </p>
+                                    <a href="#"><button class="btn-read">Read More</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Details -->
+    <section class="details py-5" id="details">
+        <h1 class="text-center">Book Details</h1>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="bk-content">
+                        <h4>Description:</h4>
+                        <p>In a dystopian future, the Capitol forces children to compete in a televised death match
+                            called the Hunger Games. Katniss Everdeen, a resourceful young woman, volunteers to take her
+                            sister's place in the Games. With survival skills and defiance, she navigates treacherous
+                            alliances and deadly challenges in a bid for survival and resistance against tyranny.</p>
+                        <h4>Genre:</h4>
+                        <p>Science Fiction, Dystopian, Young Adult</p>
+                        <h4>Country of Origin:</h4>
+                        <p>United States</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end -->
+
+    <!-- Ratings & Reviews -->
+    <section class="ratings">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4  col-md-12 col-sm-12">
+                    <div class="rt-content">
+                        <h4>Ratings:</h4>
+                        <p><i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </p>
+                        <span class="rt-star">4.4/5 </span>
+                        <span class="rare">2340 ratings and 15,000 reviews</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-8 col-md-12 col-sm-12">
+                    <div class="rv-content">
+<h4>Reviews:</h4>
+<div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar" style="width: 90%">5 Star</div>
+  </div>
+  <div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar" style="width: 75%">4 Star</div>
+  </div>
+  <div class="progress" role="progressbar" aria-label="Warning example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar" style="width: 50%">3 Star</div>
+  </div>
+  <div class="progress" role="progressbar" aria-label="Danger example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar" style="width: 25%">2 Star</div>
+  </div>
+  <div class="progress" role="progressbar" aria-label="Danger example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+    <div class="progress-bar" style="width: 5%">1 Star</div>
+  </div>
+  <div class="rv-show">
+    <p>
+        Showing best 5 out of 15,000 reviews
+    </p>
+    <ul class="rv-view">
+        <li>
+            <p>"A gripping tale of courage and survival in a brutal world."</p>
+            <span>- Jane Doe, Book Critic at The Fiction Review</span>
+        </li>
+        <li>
+            <p>"Collins' world-building is masterful, drawing readers into a hauntingly realistic future."</p>
+            <span> - John Smith, Editor at Sci-Fi Monthly</span>
+        </li>
+        <li>
+            <p>"Katniss Everdeen is a heroine for the ages, resonating with readers of all ages."</p>
+            <span>- Emily Johnson, Young Adult Author</span>
+        </li>
+        <li>
+            <p>"An intense and thrilling read that keeps you on the edge of your seat."</p>
+            <span> - Michael Brown, Literary Blogger</span>
+        </li>
+        <li>
+            <p>"The Hunger Games offers a powerful commentary on society and the human spirit." </p>
+            <span>- Sarah Lee, Professor of Literature</span>
+        </li>
+    </ul>
+  </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- end -->
+
+<!-- Team review -->
+<section class="teams py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="rv-team">
+                    <h4>Our Team Review:</h4>
+                    <p>"The Hunger Games captivates with its blend of action, social commentary, and unforgettable characters. Suzanne Collins crafts a world that feels both chillingly plausible and thrillingly cinematic. A must-read for anyone who enjoys thought-provoking dystopian fiction."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Footer -->
+
+    <footer class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <a class="navbar-brand"><img src="assets/images/logo.png" alt="logo" class="img-fluid"
+                            id="logo">Bookstragram</a>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="support">
+                        <h5>Support</h5>
+                        <ul id="content">
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Safety information</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="support">
+                        <h5>Company</h5>
+                        <ul id="content">
+                            <li><a href="about.html">About us</a></li>
+                            <li><a href="reviews.html">Reviews</a></li>
+                            <li><a href="promote.html">Promote</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of services</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="support">
+                        <h5>Contact</h5>
+                        <ul id="content">
+                            <li><a href="bookstagram.cclub@gmail.com"><i class="fa fa-envelope"></i>bookstagram.cclub@gmail.com</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="social">
+                        <h5>Social</h5>
+                        <ul id="content">
+                            <li><a href="#"><i class="fab fa-facebook"></i></a></li>
+                            <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                            <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                            <li><a href="https://youtube.com/@mydearbookstagram?si=PvBs0vXai_EWwt4i"><i class="fab fa-youtube"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- copwright   -->
+
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-6 col-3">
+                    <ul class="rights">
+                        <li>
+                            <span>@ All Rights Reserved</span>
+                        </li>
+                        <li>
+                            <img src="assets/images/Frame-3182.svg" alt="frame" class="img-fluid">
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- end -->
+
+
+
+
+
+
+
+
+    <!-- all js -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script>
+        AOS.init({
+            duration: 3000,
+        })
+    </script>
+
+    <!-- dropdown auto open js -->
+    <script>
+        $(document).ready(function () {
+            var timeout;
+            $('.dropdown').hover(function () {
+                clearTimeout(timeout); // Clear any existing timeout
+                $(this).addClass('show');
+                $(this).find('.dropdown-menu').addClass('show');
+            }, function () {
+                var $dropdownMenu = $(this).find('.dropdown-menu');
+                timeout = setTimeout(function () {
+                    $(this).removeClass('show');
+                    $dropdownMenu.removeClass('show');
+                }.bind(this), 100); // Change 500 to your desired delay in milliseconds
+            });
+        });
+    </script>
+
+    <!-- floating nav -->
+    <script>
+        let lastScrollTop = 0;
+        const navbar = document.getElementById('navbar');
+
+        window.addEventListener('scroll', () => {
+            let scrollTop = window.scrollY;
+
+            if (scrollTop > lastScrollTop) {
+                // Scroll down
+                navbar.classList.add('hidden');
+            } else {
+                // Scroll up
+                navbar.classList.remove('hidden');
+            }
+
+            lastScrollTop = scrollTop;
+        });
+    </script>
+
+    <script>
+        $('.owl-carousel').owlCarousel({
+            loop: true,
+            margin: 10,
+            autoplay: true,
+            nav: true,
+            responsive: {
+                0: {
+                    items: 1
+                },
+                600: {
+                    items: 2
+                },
+                1000: {
+                    items: 4
+                }
+            }
+        })
+    </script>
+
+
+
+    <!-- loader js -->
+    <script>
+        $(window).on("load", function () {
+            $(".loader-wrapper").fadeOut("slow");
+        });
+    </script>
+</body>
+
+</html>

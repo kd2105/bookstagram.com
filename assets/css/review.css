@@ -1,0 +1,456 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* rev-slider */
+img#olivia {
+    width: 40.5%;
+}
+
+.rev-content span {
+    font-weight: 500;
+    font-size: 14px;
+    color: #9b9b9b;
+}
+
+.rev-content h4 {
+    font-weight: 700;
+    color: #372702;
+}
+
+.rev-content .btn-read {
+    padding: 10px 60px;
+    background: #fff;
+    color: #372702;
+    position: relative;
+    box-shadow: none;
+    transition: all .6s;
+    overflow: hidden;
+}
+
+.rev-content .btn-read .fa-solid.fa-arrow-right {
+    position: absolute;
+    top: 32%;
+    right: -40%;
+    transition: all .6s;
+    opacity: 0;
+}
+
+.rev-content .btn-read:hover {
+    transition: all .6s;
+}
+
+.rev-content .btn-read:hover .fa-solid.fa-arrow-right {
+    top: 32%;
+    right: 15%;
+    transition: all .6s;
+    opacity: 1;
+}
+
+.rev-img {
+    text-align: center;
+}
+
+.rev {
+    border-right: 1px solid #372702;
+}
+
+.rev-content {
+    padding-bottom: 25px;
+}
+
+.review h1 {
+    font-weight: 700;
+    color: #372702;
+    text-align: center;
+    padding-bottom: 25px;
+}
+
+.rev-2 {
+    border-right: 1px solid #372702;
+    padding-bottom: 42px;
+    padding-right: 20px;
+}
+
+img#\32 9book {
+    margin-bottom: 12px;
+}
+
+.rev-content-2 .btn-read{
+    padding: 10px 60px;
+    background: #fff;
+    color: #372702;
+    position: relative;
+    box-shadow: none;
+    transition: all .6s;
+    overflow: hidden;
+}
+
+.rev-content-2 .btn-read .fa-solid.fa-arrow-right {
+    position: absolute;
+    top: 32%;
+    right: -40%;
+    transition: all .6s;
+    opacity: 0;
+}
+
+.rev-content-2 .btn-read:hover {
+    transition: all .6s;
+}
+
+.rev-content-2 .btn-read:hover .fa-solid.fa-arrow-right {
+    top: 32%;
+    right: 15%;
+    transition: all .6s;
+    opacity: 1;
+}
+
+.rev-content-2{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 8px 50px;
+    justify-content: center;
+    height: 650px;
+}
+
+.rev-content-2 h2 {
+    font-weight: 700;
+    color: #372702;
+}
+
+.rev-content-2 p {
+    font-weight: 500;
+    color: #372702;
+}
+
+p{
+    font-weight: 500;
+    color: #372702;
+}
+
+img#\32 9rickey-review-1-gmwz-superJumbo {
+    width: 45%;
+}
+
+.rev-4 {
+    border-right: 1px solid #372702;
+    padding-right: 20px;
+}
+
+img#\32 4auslander-review-jumbo {
+    width: 88%;
+}
+
+.rev-content-3{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 8px 50px;
+    justify-content: center;
+    height: 450px;
+}
+
+.rev-content-3 h2 {
+    font-weight: 700;
+    color: #372702;
+}
+
+.rev-content-3 p {
+    font-weight: 500;
+    color: #372702;
+}
+
+.rev-content-3 .btn-read .fa-solid.fa-arrow-right {
+    position: absolute;
+    top: 32%;
+    right: -40%;
+    transition: all .6s;
+    opacity: 0;
+}
+
+.rev-content-3 .btn-read:hover {
+    transition: all .6s;
+}
+
+.rev-content-3 .btn-read:hover .fa-solid.fa-arrow-right {
+    top: 32%;
+    right: 15%;
+    transition: all .6s;
+    opacity: 1;
+}
+
+.rev-content-3 .btn-read{
+    padding: 10px 60px;
+    background: #fff;
+    color: #372702;
+    position: relative;
+    box-shadow: none;
+    transition: all .6s;
+    overflow: hidden;
+}
+
+img#\30 6Prcic-SUB01-superJumbo {
+    width: 68%;
+}
+
+.rev-6{
+    padding-right: 20px;
+    border-right: 1px solid #372702;
+}
+
+.rev-7{
+    padding-right: 20px;
+}
+
+@media screen and (min-width:200px) and (max-width:550px) {
+    .rev {
+        border-right: none;
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-2 {
+        border-right: none;
+        padding-bottom: 0px;
+        padding-right: 0;
+        border-bottom: 1px solid #372702;
+    }
+
+    .review h1 {
+        padding-bottom: 0px;
+    }
+
+    .rev-3 {
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-content-2{
+        height: auto;
+    }
+
+    img#\30 2BALDWIN-PHOTOS1-vqpt-superJumbo {
+        border-bottom: 1px solid #372702;
+        padding-bottom: 30px;
+    }
+
+    .rev-4 {
+        border-right: none;
+        padding-right: 0px;
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-5 {
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-content-3{
+        height: auto;
+    }
+
+    .rev-content-3.text-center.align-items-center {
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-6{
+        padding-right: 0px;
+        border-right: none;
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-7{
+        padding-right: 0px;
+        border-bottom: 1px solid #372702;
+    }
+    
+}
+
+@media screen and (min-width:700px) and (max-width:1024px) {
+    .rev {
+        border-right: none;
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-2 {
+        border-right: none;
+        padding-bottom: 0px;
+        padding-right: 0;
+        border-bottom: 1px solid #372702;
+    }
+
+    .review h1 {
+        padding-bottom: 0px;
+    }
+
+    .rev-3 {
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-content-2{
+        height: auto;
+    }
+
+    img#\30 2BALDWIN-PHOTOS1-vqpt-superJumbo {
+        border-bottom: 1px solid #372702;
+        padding-bottom: 30px;
+    }
+
+    .rev-4 {
+        border-right: none;
+        padding-right: 0px;
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-5 {
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-content-3{
+        height: auto;
+    }
+
+    .rev-content-3.text-center.align-items-center {
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-6{
+        padding-right: 0px;
+        border-right: none;
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-7{
+        padding-right: 0px;
+        border-bottom: 1px solid #372702;
+    }
+    
+}
+
+@media screen and (min-width:1024px) and (max-width:1378px){
+    .rev {
+        border-right: none;
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-2 {
+        border-right: none;
+        padding-bottom: 0px;
+        padding-right: 0;
+        border-bottom: 1px solid #372702;
+    }
+
+    .review h1 {
+        padding-bottom: 0px;
+    }
+
+    .rev-3 {
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-content-2{
+        height: auto;
+    }
+
+    img#\30 2BALDWIN-PHOTOS1-vqpt-superJumbo {
+        border-bottom: 1px solid #372702;
+        padding-bottom: 30px;
+    }
+
+    .rev-4 {
+        border-right: none;
+        padding-right: 0px;
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-5 {
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-content-3{
+        height: auto;
+    }
+
+    .rev-content-3.text-center.align-items-center {
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-6{
+        padding-right: 0px;
+        border-right: none;
+        border-bottom: 1px solid #372702;
+    }
+
+    .rev-7{
+        padding-right: 0px;
+        border-bottom: 1px solid #372702;
+    }
+    
+}
+
+@media screen and (min-width:700px) and (max-width:1024px) {
+    .rev {
+        border-right: none;
+        border-bottom: none;
+        padding-bottom: 6em;
+    }
+
+    .rev-2 {
+        border-right: none;
+        padding-bottom: 20px;
+        padding-right: 0px;
+        border-bottom: none;
+    }
+
+    .review h1 {
+        padding-bottom: 20px;
+    }
+
+    .rev-3 {
+        border-bottom: none;
+    }
+
+    .rev-content-2{
+        height: 500px;
+    }
+
+    img#\30 2BALDWIN-PHOTOS1-vqpt-superJumbo {
+        border-bottom: none;
+        padding-bottom: 0px;
+    }
+
+    .rev-4 {
+        border-right: none;
+        padding-right: 0px;
+        border-bottom: none;
+    }
+
+    .rev-5 {
+        border-bottom: none;
+    }
+
+    .rev-content-3{
+        height: 320px;
+    }
+
+    .rev-content-3.text-center.align-items-center {
+        border-bottom: none;
+    }
+
+    .rev-6{
+        padding-right: 0px;
+        border-right: none;
+        border-bottom: none;
+    }
+
+    .rev-7{
+        padding-right: 0px;
+        border-bottom: none;
+    }
+}
